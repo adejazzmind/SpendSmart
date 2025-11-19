@@ -1,0 +1,23 @@
+﻿@model List<SpendSmart.Models.User>
+
+<h2>Users</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Profession</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.Name</td>
+                <td>@u.Age</td>
+                <td>@u.Profession</td>
+            </tr>
+        }
+    </tbody>
+</table>

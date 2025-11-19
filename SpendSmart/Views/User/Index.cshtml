@@ -1,0 +1,25 @@
+﻿<table class="table">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Address</th>
+            <th>Profession</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var user in Model)
+        {
+            <tr>
+                <td>@user.Name</td>
+                <td>@user.Age</td>
+                <td>@user.Address</td>
+                <td>@user.Profession</td>
+                <td>
+                    <a asp-action="Details" asp-route-id="@user.UserId" class="btn btn-info">View Expenses</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
